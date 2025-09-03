@@ -1,0 +1,15 @@
+/Users/master/Desktop/Te4/C#/övning3/övning3/bin/Debug/net9.0/övning3
+/Users/master/Desktop/Te4/C#/övning3/övning3/bin/Debug/net9.0/övning3.deps.json
+/Users/master/Desktop/Te4/C#/övning3/övning3/bin/Debug/net9.0/övning3.runtimeconfig.json
+/Users/master/Desktop/Te4/C#/övning3/övning3/bin/Debug/net9.0/övning3.dll
+/Users/master/Desktop/Te4/C#/övning3/övning3/bin/Debug/net9.0/övning3.pdb
+/Users/master/Desktop/Te4/C#/övning3/övning3/obj/Debug/net9.0/övning3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/master/Desktop/Te4/C#/övning3/övning3/obj/Debug/net9.0/övning3.AssemblyInfoInputs.cache
+/Users/master/Desktop/Te4/C#/övning3/övning3/obj/Debug/net9.0/övning3.AssemblyInfo.cs
+/Users/master/Desktop/Te4/C#/övning3/övning3/obj/Debug/net9.0/övning3.csproj.CoreCompileInputs.cache
+/Users/master/Desktop/Te4/C#/övning3/övning3/obj/Debug/net9.0/övning3.sourcelink.json
+/Users/master/Desktop/Te4/C#/övning3/övning3/obj/Debug/net9.0/övning3.dll
+/Users/master/Desktop/Te4/C#/övning3/övning3/obj/Debug/net9.0/refint/övning3.dll
+/Users/master/Desktop/Te4/C#/övning3/övning3/obj/Debug/net9.0/övning3.pdb
+/Users/master/Desktop/Te4/C#/övning3/övning3/obj/Debug/net9.0/övning3.genruntimeconfig.cache
+/Users/master/Desktop/Te4/C#/övning3/övning3/obj/Debug/net9.0/ref/övning3.dll
